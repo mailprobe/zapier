@@ -1,6 +1,6 @@
 {
   "name": "zapier-mailprobe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MailProbe is an email verification API that checks in real time whether an email address exists and can receive mail.",
   "homepage": "https://mailprobe.dev",
   "main": "index.js",

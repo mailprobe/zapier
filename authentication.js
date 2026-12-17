@@ -12,7 +12,7 @@ module.exports = {
   ],
   // The balance endpoint costs no credit: a key that reads it can verify.
   test: {
-    url: 'https://mailprobe.dev/api/v1/credits',
+    url: 'https://api.mailprobe.dev/v1/credits',
     method: 'GET',
   },
 };

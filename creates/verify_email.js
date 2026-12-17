@@ -1,4 +1,4 @@
-const VERIFY_URL = 'https://mailprobe.dev/api/v1/verify';
+const VERIFY_URL = 'https://api.mailprobe.dev/v1/verify';
 
 // Zapier gives a step 30 seconds in all. A mail server that stays silent can hold
 // MailProbe longer than that, so the request gives up just before Zapier does.

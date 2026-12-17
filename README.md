@@ -6,9 +6,9 @@ It is published on Zapier: [MailProbe integrations](https://zapier.com/apps/mail
 
 ## What it does
 
-**Verify Email** (action) sends one address to `POST https://mailprobe.dev/api/v1/verify` and returns its result: `status` (valid, risky, invalid or unknown), the raw SMTP `result`, a 0-100 `score`, the `reason` when the verdict is not a plain deliverable, a suggested correction (`did_you_mean`), and the disposable, role-based, free-provider and catch-all flags. Each check uses one MailProbe credit.
+**Verify Email** (action) sends one address to `POST https://api.mailprobe.dev/v1/verify` and returns its result: `status` (valid, risky, invalid or unknown), the raw SMTP `result`, a 0-100 `score`, the `reason` when the verdict is not a plain deliverable, a suggested correction (`did_you_mean`), and the disposable, role-based, free-provider and catch-all flags. Each check uses one MailProbe credit.
 
-The connection asks for a MailProbe API key, created in the Developer tab of the [MailProbe dashboard](https://mailprobe.dev/dashboard/#/developer). It is tested against `GET /api/v1/credits`, which costs no credit.
+The connection asks for a MailProbe API key, created in the Developer tab of the [MailProbe dashboard](https://mailprobe.dev/dashboard/#/developer). It is tested against `GET https://api.mailprobe.dev/v1/credits`, which costs no credit.
 
 ## How it behaves
 
